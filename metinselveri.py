@@ -1,0 +1,20 @@
+okul = " kayseri Fen lisesi "
+tarih = "1893 "
+print(okul+tarih)
+print(okul.upper())
+print(okul.lower())
+print(okul.capitalize())
+print(okul.split("e"))
+print(okul)
+print(okul.strip())
+print(okul.startswith("k"))
+print(okul.startswith(" "))
+print(okul.count(" "))
+
+print(okul[9])
+print(okul[1:8])
+print(okul[:8])
+print(okul[0:18:2])
+print(okul[:-8])
+print(okul[18:0:-1])
+print(len(okul))
